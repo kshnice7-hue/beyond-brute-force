@@ -2,6 +2,7 @@
 
 **Does Breaking Bitcoin Really Require a Quantum Computer?**
 Exploratory mathematics research note, December 2026.
+DOI: [10.5281/zenodo.25118935](https://doi.org/10.5281/zenodo.25118935)
 
 This note asks whether a different mathematical representation could offer a
 different way to think about Bitcoin's cryptographic search problem. It
